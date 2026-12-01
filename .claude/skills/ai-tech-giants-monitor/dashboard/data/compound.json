@@ -1,32 +1,32 @@
 [
  {
   "monthly": 0,
-  "optimistic_months": 11,
-  "neutral_months": 63,
+  "optimistic_months": 6,
+  "neutral_months": 45,
   "pessimistic_months": null
  },
  {
   "monthly": 300,
-  "optimistic_months": 8,
-  "neutral_months": 24,
-  "pessimistic_months": 68
+  "optimistic_months": 5,
+  "neutral_months": 18,
+  "pessimistic_months": 63
  },
  {
   "monthly": 500,
-  "optimistic_months": 7,
-  "neutral_months": 18,
-  "pessimistic_months": 42
+  "optimistic_months": 4,
+  "neutral_months": 13,
+  "pessimistic_months": 38
  },
  {
   "monthly": 808,
-  "optimistic_months": 6,
-  "neutral_months": 12,
-  "pessimistic_months": 25
+  "optimistic_months": 4,
+  "neutral_months": 9,
+  "pessimistic_months": 23
  },
  {
   "monthly": 1000,
-  "optimistic_months": 5,
-  "neutral_months": 10,
-  "pessimistic_months": 20
+  "optimistic_months": 3,
+  "neutral_months": 8,
+  "pessimistic_months": 18
  }
 ]
