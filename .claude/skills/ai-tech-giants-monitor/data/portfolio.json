@@ -58,13 +58,6 @@
    "cost": 762.85,
    "vol": 0.7,
    "group": "musk"
-  },
-  {
-   "symbol": "SOXX",
-   "shares": 1,
-   "cost": 170.48,
-   "vol": 0.4,
-   "group": "semi"
   }
  ],
  "goal": {
@@ -104,6 +97,11 @@
    "date": "2026-11-12",
    "symbol": "NVDA",
    "amount": 330.23
+  },
+  {
+   "date": "2026-12-01",
+   "symbol": "SOXX",
+   "amount": -142.89
   }
  ],
  "short_term": {
@@ -155,6 +153,10 @@
   {
    "date": "2026-11-30",
    "market_value": 21017.65
+  },
+  {
+   "date": "2026-12-03",
+   "market_value": 21498.37
   }
  ],
  "tw_positions": [
@@ -168,9 +170,10 @@
   {
    "symbol": "0050.TW",
    "name": "0050",
-   "shares": 2600,
-   "cost": 222681,
-   "account": "永豐"
+   "shares": 2750,
+   "cost": 235449,
+   "account": "永豐",
+   "note": "11/21→12/4 多 150 股、成本多 12,768（約 85.1 元／股；截圖無成交紀錄，推測定期定額）"
   },
   {
    "symbol": "00878.TW",
@@ -195,5 +198,22 @@
   }
  ],
  "twd_goal": 1000000,
- "plan_monthly_twd": 20000
+ "plan_monthly_twd": 20000,
+ "realized": [
+  {
+   "date": "2026-11-05",
+   "symbol": "SOXX",
+   "shares": 2,
+   "pnl": -71.66
+  },
+  {
+   "date": "2026-12-01",
+   "symbol": "SOXX",
+   "shares": 1,
+   "proceeds": 142.89,
+   "cost": 170.48,
+   "pnl": -27.59,
+   "book": "00000348"
+  }
+ ]
 }

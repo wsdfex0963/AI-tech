@@ -3,8 +3,8 @@
   "kind": "todo",
   "key": "t1",
   "date_label": "",
-  "title": "NVDA：看完國會與 SEC 消息再決定加不加",
-  "detail": "12/2 眾議院訪談逐字稿可能公布、12/3 參議院聽證。上限 18 股，兩帳戶合計 15 股",
+  "title": "NVDA：聽證後先不加",
+  "detail": "走私晶片＋傳喚商務部長＝出口管制風險；SEC 調查還在。上限 18 股，兩帳戶合計 15 股",
   "tone": "amber",
   "url": ""
  },
@@ -22,15 +22,15 @@
   "key": "t3",
   "date_label": "",
   "title": "MU：$820 賣單還掛著",
-  "detail": "11/30 收 $690.46，還差 18.8%",
+  "detail": "12/3 收 $761.10，還差 7.7%；財報約 12/16（推估）",
   "tone": "green",
   "url": ""
  },
  {
   "kind": "calendar",
   "key": "c1",
-  "date_label": "12/2（三）",
-  "title": "眾議院訪談逐字稿（可能）",
+  "date_label": "12/4（五）",
+  "title": "美國 11 月非農就業",
   "detail": "",
   "tone": "",
   "url": ""
@@ -38,15 +38,6 @@
  {
   "kind": "calendar",
   "key": "c2",
-  "date_label": "12/3（四）",
-  "title": "參議院聽證、AWS 晶片發表",
-  "detail": "",
-  "tone": "",
-  "url": ""
- },
- {
-  "kind": "calendar",
-  "key": "c3",
   "date_label": "12/8（二）",
   "title": "SPCX 全數解禁",
   "detail": "",
@@ -55,7 +46,7 @@
  },
  {
   "kind": "calendar",
-  "key": "c4",
+  "key": "c3",
   "date_label": "12/9（三）",
   "title": "FOMC 利率決議",
   "detail": "",
@@ -64,7 +55,7 @@
  },
  {
   "kind": "calendar",
-  "key": "c5",
+  "key": "c4",
   "date_label": "12/16（三）",
   "title": "MU 財報（推估）",
   "detail": "",
@@ -73,7 +64,7 @@
  },
  {
   "kind": "calendar",
-  "key": "c6",
+  "key": "c5",
   "date_label": "年底前",
   "title": "特斯拉／SpaceX 可能宣布合併",
   "detail": "",
@@ -84,27 +75,27 @@
   "kind": "news",
   "key": "n1",
   "date_label": "",
-  "title": "黃仁勳 11/23 復職執行長（董事會一致通過）",
-  "detail": "董事會說已聽取美國政府高層意見，認為沒有國安風險；內部調查繼續。",
+  "title": "參議院聽證（12/3）：黃仁勳承認晶片很可能被走私到中國",
+  "detail": "委員會決議傳喚商務部長；川普 12/4 說沒有犯罪、國會該停止聽證。",
   "tone": "",
-  "url": "https://www.sec.gov/Archives/edgar/data/0001045810/000104581026000090/nov23pressrelease.htm"
+  "url": "https://www.cnbc.com/2026/12/04/trump-jensen-huang-nvidia-china.html"
  },
  {
   "kind": "news",
   "key": "n2",
   "date_label": "",
-  "title": "特斯拉與 SpaceX 合併談判：年底前可能談定，全換股",
-  "detail": "雙方由獨立董事組成的委員會談，馬斯克不參與；要特斯拉股東投票通過。",
+  "title": "台股 12/4 跌 1,079 點（−2.6%）",
+  "detail": "WSJ 報導 OpenAI 第四季營收未達內部目標，AI 族群賣壓；台積電翻黑，外資賣超 412 億。",
   "tone": "",
-  "url": "https://www.bloomberg.com/news/articles/2026-11-12/spacex-and-tesla-talks-on-record-merger-are-said-to-progress"
+  "url": "https://www.chinatimes.com/realtimenews/20261204002776-260410"
  },
  {
   "kind": "news",
   "key": "n3",
   "date_label": "",
-  "title": "AWS re:Invent：自家 Trainium 晶片 2027 年底起對外賣",
-  "detail": "OpenAI 簽了約 2 GW 的 Trainium 用量；晶片由台積電 3 奈米代工。",
+  "title": "特斯拉股東會（12/3）：合併有進展、還沒達成",
+  "detail": "換股比例還沒公布；外界估每股 TSLA 換 3.0～3.7 股 SPCX。",
   "tone": "",
-  "url": "https://www.trendforce.com/news/2026/11/30/news-amazon-reportedly-pushes-direct-ai-chip-sales-to-rival-nvidia-tsmc-3nm-capacity-could-pose-a-challenge/"
+  "url": "https://www.fool.com/investing/2026/12/03/how-many-spacex-shares-could-tesla-investors-get-in-a-merger/"
  }
 ]

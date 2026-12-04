@@ -98,8 +98,11 @@ def main():
                   tone=x.get('tone', ''), url=x.get('url', '')) for k in ('todos', 'calendar', 'news') for x in NT.get(k, [])]
 
     # 台美合併：台股與匯率取 D 當天或之前最近一筆；全部換成台幣
+    TWS = [t['symbol'] for t in P.get('tw_positions', [])]                    # 台股用自己市場最新一天的收盤（常比美股多一天）
+    TD = max([d for d in px if all(s in px[d] for s in TWS)] or [D]) if TWS else D
     def last(sym, on=None):
-        ds = [d for d in sorted(px) if d <= (on or D) and sym in px[d]]; return px[ds[-1]][sym]
+        lim = on or (TD if sym in TWS else D)
+        ds = [d for d in sorted(px) if d <= lim and sym in px[d]]; return px[ds[-1]][sym]
     wkp = lambda sym: round((last(sym) / last(sym, LW['date']) - 1) * 100, 1)
     fx = last('TWD=X'); TW = P.get('tw_positions', []); twv = {t['symbol']: t['shares'] * last(t['symbol']) for t in TW}
     us_twd = MV * fx; tw_twd = sum(twv.values()); ALL = us_twd + tw_twd; GT = P.get('twd_goal', 1000000)
@@ -109,7 +112,7 @@ def main():
                       weight_pct=round(twv[t['symbol']] / ALL * 100, 1), week_pct=wkp(t['symbol']), light='green') for t in TW]
     combined.sort(key=lambda r: -r['value_twd'])
     tw_cost = sum(t.get('cost', 0) for t in TW)
-    summary[0].update(tw_n=len(TW), tw_pnl=round(tw_twd - tw_cost) if tw_cost else None, tw_return_pct=round((tw_twd / tw_cost - 1) * 100, 1) if tw_cost else None,
+    summary[0].update(tw_as_of_label=md(TD), tw_n=len(TW), tw_pnl=round(tw_twd - tw_cost) if tw_cost else None, tw_return_pct=round((tw_twd / tw_cost - 1) * 100, 1) if tw_cost else None,
                       headline=NT.get('headline', ''))
     summary[0].update(fx=round(fx, 2), total_twd=round(ALL), us_twd=round(us_twd), tw_twd=round(tw_twd), us_share_pct=round(us_twd / ALL * 100, 1),
                       tw_share_pct=round(tw_twd / ALL * 100, 1), us_goal_twd=GT, us_goal_pct=round(us_twd / GT * 100, 1), us_goal_gap_twd=round(GT - us_twd))

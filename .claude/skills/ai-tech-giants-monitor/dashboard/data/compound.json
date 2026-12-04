@@ -2,13 +2,13 @@
  {
   "monthly": 0,
   "optimistic_months": 6,
-  "neutral_months": 45,
+  "neutral_months": 42,
   "pessimistic_months": null
  },
  {
   "monthly": 300,
   "optimistic_months": 5,
-  "neutral_months": 18,
+  "neutral_months": 17,
   "pessimistic_months": 63
  },
  {
@@ -19,9 +19,9 @@
  },
  {
   "monthly": 808,
-  "optimistic_months": 4,
+  "optimistic_months": 3,
   "neutral_months": 9,
-  "pessimistic_months": 23
+  "pessimistic_months": 22
  },
  {
   "monthly": 1000,
