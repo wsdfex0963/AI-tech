@@ -2,8 +2,8 @@
  {
   "target_date": "2026-12-31",
   "label": "2026/12/31",
-  "lump_sum": 8283,
-  "monthly": 8344,
+  "lump_sum": 9238,
+  "monthly": 9303,
   "months": 1,
   "prob_pct": 0,
   "is_default": 0
@@ -11,28 +11,28 @@
  {
   "target_date": "2027-03-31",
   "label": "2027/3/31",
-  "lump_sum": 7591,
-  "monthly": 1934,
+  "lump_sum": 8546,
+  "monthly": 2177,
   "months": 4,
-  "prob_pct": 12,
+  "prob_pct": 8,
   "is_default": 0
  },
  {
   "target_date": "2027-06-30",
   "label": "2027/6/30",
-  "lump_sum": 6908,
-  "monthly": 1018,
+  "lump_sum": 7862,
+  "monthly": 1158,
   "months": 7,
-  "prob_pct": 20,
+  "prob_pct": 17,
   "is_default": 1
  },
  {
   "target_date": "2027-12-31",
   "label": "2027/12/31",
-  "lump_sum": 5576,
-  "monthly": 453,
+  "lump_sum": 6529,
+  "monthly": 530,
   "months": 13,
-  "prob_pct": 31,
+  "prob_pct": 27,
   "is_default": 0
  }
 ]
