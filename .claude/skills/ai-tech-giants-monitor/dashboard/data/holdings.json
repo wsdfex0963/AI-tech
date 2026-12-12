@@ -2,54 +2,54 @@
  {
   "symbol": "TSM",
   "shares": 25,
-  "weight_pct": 43.6,
-  "close": 358.41,
-  "day_pct": -4.7,
-  "week_pct": -4.7,
+  "weight_pct": 42.6,
+  "close": 330.97,
+  "day_pct": 2.1,
+  "week_pct": -12.0,
   "light": "green",
   "light_label": "綠燈",
-  "note": "AWS Trainium 用台積電 3 奈米；12/4 台積電（2330）由紅翻黑，帶頭拖累台股"
+  "note": "12/11 跟著費半跌約 5%；AI 資料中心融資疑慮是新變數，10 月營收創新高的基本面還沒變"
  },
  {
   "symbol": "MU",
   "shares": 5,
-  "weight_pct": 17.7,
-  "close": 727.08,
-  "day_pct": -4.5,
-  "week_pct": -4.5,
+  "weight_pct": 19.5,
+  "close": 756.75,
+  "day_pct": 6.6,
+  "week_pct": -0.6,
   "light": "amber",
   "light_label": "黃燈",
-  "note": "財報 12/17（四）盤後（公司已公告）；$820 賣單還掛著"
+  "note": "財報 12/17（四）盤後；$820 賣單離 12/11 收盤還差 8.4%"
  },
  {
   "symbol": "TSLA",
   "shares": 6,
-  "weight_pct": 12.0,
-  "close": 410.65,
-  "day_pct": -3.3,
-  "week_pct": -3.3,
-  "light": "amber",
-  "light_label": "黃燈",
-  "note": "12/7 合併取消（價格談不攏、委員會解散）；Baird 降評到中立、目標價 $375。回到本業，下次驗證是 Q4 財報（約 1 月底）"
+  "weight_pct": 10.8,
+  "close": 349.17,
+  "day_pct": 0.4,
+  "week_pct": -17.8,
+  "light": "green",
+  "light_label": "綠燈",
+  "note": "合併取消後回到本業；下次驗證是 Q4 財報（約 1 月底）"
  },
  {
   "symbol": "NVDA",
   "shares": 15,
-  "weight_pct": 10.1,
-  "close": 138.81,
-  "day_pct": -7.8,
-  "week_pct": -7.8,
+  "weight_pct": 9.9,
+  "close": 127.53,
+  "day_pct": 1.6,
+  "week_pct": -15.3,
   "light": "amber",
   "light_label": "黃燈",
-  "note": "12/3 參議院聽證：黃仁勳承認晶片很可能被走私到中國，委員會決議傳喚商務部長；12/4 川普說沒有犯罪、國會該停止聽證。SEC 會計調查仍無官方消息。上限 18 股：目前 15 股，還能加 3 股（加滿約佔 11.9%）"
+  "note": "它投資的 AI 雲端商 Nscale 因融資沒到位、暫停一座資料中心；SEC 會計調查、出口管制仍未落幕。上限 18 股：目前 15 股，還能加 3 股（加滿約佔 11.6%）"
  },
  {
   "symbol": "GOOGL",
   "shares": 6,
   "weight_pct": 8.3,
-  "close": 285.39,
-  "day_pct": -2.2,
-  "week_pct": -2.2,
+  "close": 268.85,
+  "day_pct": -1.2,
+  "week_pct": -7.8,
   "light": "amber",
   "light_label": "黃燈",
   "note": "廣告成長放慢；下次驗證是 Q4 財報（約 2 月初）"
@@ -57,10 +57,10 @@
  {
   "symbol": "AAPL",
   "shares": 3,
-  "weight_pct": 5.0,
-  "close": 345.87,
-  "day_pct": -0.3,
-  "week_pct": -0.3,
+  "weight_pct": 5.2,
+  "close": 338.65,
+  "day_pct": -0.8,
+  "week_pct": -2.4,
   "light": "green",
   "light_label": "綠燈",
   "note": ""
@@ -68,12 +68,12 @@
  {
   "symbol": "SPCX",
   "shares": 5,
-  "weight_pct": 3.2,
-  "close": 132.01,
-  "day_pct": -4.9,
-  "week_pct": -4.9,
-  "light": "amber",
-  "light_label": "黃燈",
-  "note": "合併取消＝不會被稀釋；明天 12/8 全數解禁（最大供給）"
+  "weight_pct": 3.7,
+  "close": 144.76,
+  "day_pct": 4.0,
+  "week_pct": 4.3,
+  "light": "green",
+  "light_label": "綠燈",
+  "note": "12/8 解禁後不跌反漲（12/11 收 $144.76）；馬斯克本人持股鎖到 2027 年 6 月"
  }
 ]

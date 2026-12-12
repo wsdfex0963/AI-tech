@@ -1,25 +1,25 @@
 {
-  "period": "美股 2026-12-04、台股 2026-12-07 收盤",
+  "period": "2026-12-11 收盤（台美股同一天）",
   "holdings": {
     "NVDA": {
       "light": "amber",
-      "note": "12/3 參議院聽證：黃仁勳承認晶片很可能被走私到中國，委員會決議傳喚商務部長；12/4 川普說沒有犯罪、國會該停止聽證。SEC 會計調查仍無官方消息"
+      "note": "它投資的 AI 雲端商 Nscale 因融資沒到位、暫停一座資料中心；SEC 會計調查、出口管制仍未落幕"
     },
     "MU": {
       "light": "amber",
-      "note": "財報 12/17（四）盤後（公司已公告）；$820 賣單還掛著"
+      "note": "財報 12/17（四）盤後；$820 賣單離 12/11 收盤還差 8.4%"
     },
     "TSM": {
       "light": "green",
-      "note": "AWS Trainium 用台積電 3 奈米；12/4 台積電（2330）由紅翻黑，帶頭拖累台股"
-    },
-    "TSLA": {
-      "light": "amber",
-      "note": "12/7 合併取消（價格談不攏、委員會解散）；Baird 降評到中立、目標價 $375。回到本業，下次驗證是 Q4 財報（約 1 月底）"
+      "note": "12/11 跟著費半跌約 5%；AI 資料中心融資疑慮是新變數，10 月營收創新高的基本面還沒變"
     },
     "SPCX": {
-      "light": "amber",
-      "note": "合併取消＝不會被稀釋；明天 12/8 全數解禁（最大供給）"
+      "light": "green",
+      "note": "12/8 解禁後不跌反漲（12/11 收 $144.76）；馬斯克本人持股鎖到 2027 年 6 月"
+    },
+    "TSLA": {
+      "light": "green",
+      "note": "合併取消後回到本業；下次驗證是 Q4 財報（約 1 月底）"
     },
     "GOOGL": {
       "light": "amber",
@@ -34,67 +34,61 @@
     {
       "key": "t1",
       "tone": "amber",
-      "title": "NVDA：聽證後先不加",
-      "detail": "走私晶片＋傳喚商務部長＝出口管制風險；SEC 調查還在。上限 18 股，兩帳戶合計 15 股"
+      "title": "SPCX：解禁過了、沒跌反漲，加不加由你決定",
+      "detail": "12/1 說好的條件已到。要加的話先把上限改成 7 股；現價比 12/7 高約 12%，不急著追"
     },
     {
       "key": "t2",
       "tone": "amber",
-      "title": "SPCX：合併取消，只等 12/8 解禁",
-      "detail": "看完 12/8～12/9 再決定加不加；要加先把上限改成 7 股（上限第二次上修）"
+      "title": "NVDA：先不加",
+      "detail": "SEC 調查、出口管制、AI 資料中心融資疑慮三件事都還沒落幕。上限 18 股，兩帳戶合計 15 股"
     },
     {
       "key": "t3",
       "tone": "green",
       "title": "MU：$820 賣單還掛著",
-      "detail": "12/4 收 $727.08，還差 12.8%；財報 12/17 盤後"
+      "detail": "12/11 收 $756.75，還差 8.4%；財報 12/17 盤後"
     }
   ],
   "calendar": [
     {
       "key": "c1",
-      "date_label": "12/8（二）",
-      "title": "SPCX 全數解禁",
-      "detail": ""
-    },
-    {
-      "key": "c2",
-      "date_label": "12/9（三）",
-      "title": "FOMC 利率決議",
-      "detail": ""
-    },
-    {
-      "key": "c3",
       "date_label": "12/17（四）",
       "title": "MU 財報（盤後）",
       "detail": ""
     },
     {
-      "key": "c4",
+      "key": "c2",
       "date_label": "1 月底",
       "title": "TSLA 第四季財報（推估）",
+      "detail": ""
+    },
+    {
+      "key": "c3",
+      "date_label": "2027 年 6 月",
+      "title": "SPCX 馬斯克持股解禁",
       "detail": ""
     }
   ],
   "news": [
     {
       "key": "n1",
-      "title": "特斯拉與 SpaceX 取消合併（12/7）",
-      "detail": "特斯拉申報：無法就條件達成協議，兩邊委員會解散；TSLA 盤中約 −11%，Baird 降評。",
-      "url": "https://www.cbsnews.com/news/tesla-spacex-call-off-merger-discussions/"
+      "title": "台股 12/11 暴跌 2,066 點（−5.3%），史上第 6 大跌點",
+      "detail": "AI 雲端商 Nscale 因融資沒到位暫停資料中心，加上美國 11 月 CPI 年增 3.7%；費半 −4.7%、台積電 ADR −5%。",
+      "url": "https://tw.news.yahoo.com/ai%E7%96%91%E6%85%AE%E5%8D%87-%E8%82%A1%E5%8C%AF%E9%9B%99%E6%AE%BA%E5%8F%B0%E8%82%A1%E8%B7%8C2065%E9%BB%9E-201000379.html"
     },
     {
       "key": "n2",
-      "title": "美光財報定在 12/17 盤後",
-      "detail": "上季給的這季指引：營收約 615 億美元、EPS 約 $38.15。",
-      "url": "https://finviz.com/news/425476/micron-technology-to-report-fiscal-first-quarter-results-on-december-17-2026"
+      "title": "聯準會 12/9 升息一碼到 4.00～4.25%",
+      "detail": "今年第二次升息；點陣圖預告 2027 年還會再升兩次。",
+      "url": "https://www.cnbc.com/2026/12/09/fed-rate-decision-december-2026-live-updates.html"
     },
     {
       "key": "n3",
-      "title": "參議院聽證（12/3）：黃仁勳承認晶片很可能被走私到中國",
-      "detail": "委員會決議傳喚商務部長；川普說沒有犯罪、國會該停止聽證。",
-      "url": "https://www.cnbc.com/2026/12/04/trump-jensen-huang-nvidia-china.html"
+      "title": "SpaceX 12/8 全數解禁後不跌反漲",
+      "detail": "最多約 7.98 億股可賣；12/8 漲 5.4%，12/11 收 $144.76。",
+      "url": "https://finance.yahoo.com/markets/stocks/articles/spacex-stock-rallied-lockup-expiration-122258608.html"
     }
   ],
-  "headline": "特斯拉與 SpaceX 12/7 宣布取消合併（價格談不攏），TSLA 盤中跌約 11%。SPCX 加碼要等的兩件事只剩明天 12/8 解禁；MU 財報 12/17。"
+  "headline": "台股 12/11 暴跌 2,066 點、聯準會 12/9 升息：總資產 192.1 萬，比上一期少約 20.6 萬（−9.7%）。照規則沒有要賣的；SPCX 解禁後反而漲，加不加等你決定。"
 }

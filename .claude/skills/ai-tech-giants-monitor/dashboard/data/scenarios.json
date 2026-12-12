@@ -1,46 +1,46 @@
 [
  {
-  "date": "2026-12-04",
-  "label": "現在（12/4）",
+  "date": "2026-12-11",
+  "label": "現在（12/11）",
   "is_base": 1,
-  "optimistic": 20552,
-  "neutral": 20552,
-  "pessimistic": 20552,
-  "opt_ret": -5.3,
-  "neu_ret": -5.3,
-  "pes_ret": -5.3
+  "optimistic": 19419,
+  "neutral": 19419,
+  "pessimistic": 19419,
+  "opt_ret": -10.5,
+  "neu_ret": -10.5,
+  "pes_ret": -10.5
  },
  {
   "date": "2026-12-31",
   "label": "2026/12/31",
   "is_base": 0,
-  "optimistic": 23358,
-  "neutral": 20697,
-  "pessimistic": 18353,
-  "opt_ret": 7.6,
-  "neu_ret": -4.6,
-  "pes_ret": -15.4
+  "optimistic": 21672,
+  "neutral": 19520,
+  "pessimistic": 17593,
+  "opt_ret": -0.1,
+  "neu_ret": -10.0,
+  "pes_ret": -18.9
  },
  {
   "date": "2027-03-31",
   "label": "2027/3/31",
   "is_base": 0,
-  "optimistic": 27278,
-  "neutral": 21189,
-  "pessimistic": 16512,
-  "opt_ret": 25.7,
-  "neu_ret": -2.4,
-  "pes_ret": -23.9
+  "optimistic": 25560,
+  "neutral": 19985,
+  "pessimistic": 15674,
+  "opt_ret": 17.8,
+  "neu_ret": -7.9,
+  "pes_ret": -27.8
  },
  {
   "date": "2027-06-30",
   "label": "2027/6/30",
   "is_base": 0,
-  "optimistic": 30409,
-  "neutral": 21699,
-  "pessimistic": 15571,
-  "opt_ret": 40.1,
-  "neu_ret": -0.0,
-  "pes_ret": -28.2
+  "optimistic": 28563,
+  "neutral": 20465,
+  "pessimistic": 14747,
+  "opt_ret": 31.6,
+  "neu_ret": -5.7,
+  "pes_ret": -32.0
  }
 ]

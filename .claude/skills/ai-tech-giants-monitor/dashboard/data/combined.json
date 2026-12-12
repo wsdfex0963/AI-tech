@@ -4,9 +4,9 @@
   "name": "中信金",
   "market": "台",
   "shares": 13000,
-  "value_twd": 799500,
-  "weight_pct": 39.1,
-  "week_pct": -5.7,
+  "value_twd": 741000,
+  "weight_pct": 38.6,
+  "week_pct": -12.6,
   "light": "green"
  },
  {
@@ -14,9 +14,9 @@
   "name": "TSM",
   "market": "美",
   "shares": 25,
-  "value_twd": 294971,
-  "weight_pct": 14.4,
-  "week_pct": -4.7,
+  "value_twd": 273381,
+  "weight_pct": 14.2,
+  "week_pct": -12.0,
   "light": "green"
  },
  {
@@ -24,9 +24,9 @@
   "name": "0050",
   "market": "台",
   "shares": 2750,
-  "value_twd": 252038,
+  "value_twd": 236913,
   "weight_pct": 12.3,
-  "week_pct": -7.6,
+  "week_pct": -13.2,
   "light": "green"
  },
  {
@@ -34,9 +34,9 @@
   "name": "00878",
   "market": "台",
   "shares": 6000,
-  "value_twd": 170280,
-  "weight_pct": 8.3,
-  "week_pct": -4.7,
+  "value_twd": 165000,
+  "weight_pct": 8.6,
+  "week_pct": -7.6,
   "light": "green"
  },
  {
@@ -44,9 +44,9 @@
   "name": "MU",
   "market": "美",
   "shares": 5,
-  "value_twd": 119677,
-  "weight_pct": 5.9,
-  "week_pct": -4.5,
+  "value_twd": 125015,
+  "weight_pct": 6.5,
+  "week_pct": -0.6,
   "light": "amber"
  },
  {
@@ -54,9 +54,9 @@
   "name": "永豐金",
   "market": "台",
   "shares": 3000,
-  "value_twd": 116850,
-  "weight_pct": 5.7,
-  "week_pct": -0.1,
+  "value_twd": 108450,
+  "weight_pct": 5.6,
+  "week_pct": -7.3,
   "light": "green"
  },
  {
@@ -64,19 +64,19 @@
   "name": "TSLA",
   "market": "美",
   "shares": 6,
-  "value_twd": 81112,
-  "weight_pct": 4.0,
-  "week_pct": -3.3,
-  "light": "amber"
+  "value_twd": 69219,
+  "weight_pct": 3.6,
+  "week_pct": -17.8,
+  "light": "green"
  },
  {
   "symbol": "NVDA",
   "name": "NVDA",
   "market": "美",
   "shares": 15,
-  "value_twd": 68544,
-  "weight_pct": 3.4,
-  "week_pct": -7.8,
+  "value_twd": 63204,
+  "weight_pct": 3.3,
+  "week_pct": -15.3,
   "light": "amber"
  },
  {
@@ -84,9 +84,9 @@
   "name": "GOOGL",
   "market": "美",
   "shares": 6,
-  "value_twd": 56370,
+  "value_twd": 53297,
   "weight_pct": 2.8,
-  "week_pct": -2.2,
+  "week_pct": -7.8,
   "light": "amber"
  },
  {
@@ -94,9 +94,9 @@
   "name": "AAPL",
   "market": "美",
   "shares": 3,
-  "value_twd": 34158,
+  "value_twd": 33567,
   "weight_pct": 1.7,
-  "week_pct": -0.3,
+  "week_pct": -2.4,
   "light": "green"
  },
  {
@@ -104,9 +104,9 @@
   "name": "國泰數位支付",
   "market": "台",
   "shares": 1000,
-  "value_twd": 29420,
-  "weight_pct": 1.4,
-  "week_pct": -9.8,
+  "value_twd": 28110,
+  "weight_pct": 1.5,
+  "week_pct": -13.8,
   "light": "green"
  },
  {
@@ -114,9 +114,9 @@
   "name": "SPCX",
   "market": "美",
   "shares": 5,
-  "value_twd": 21729,
-  "weight_pct": 1.1,
-  "week_pct": -4.9,
-  "light": "amber"
+  "value_twd": 23914,
+  "weight_pct": 1.2,
+  "week_pct": 4.3,
+  "light": "green"
  }
 ]
